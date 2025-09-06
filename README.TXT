@@ -20,4 +20,4 @@ How to start this project: Create one or more TicketMachine objects.
 Q47: if the value for the parameter is set to zero I assume it would create and error due to no money being needed
 Q48: I think as long as the inserted amount of money is greater then 0 it will continue to function as it's supposed to
 , it doesn't make a difference to the behavior as long as you use an amount greater then 0
-Q51: 
+
